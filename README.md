@@ -1,4 +1,4 @@
-## 👋 Hi, I'm Liang (Liangyu Chen)
+## 👋 Hi, I'm Liang
 
 **Backend & pipeline engineer with an animator's eye.** I build the systems behind products and productions: API and payment integrations, AI features that hold up in production, and VFX pipeline tools. I came to engineering from animation (including rigging on a Disney Jr. series), so I judge the result, not just the code.
 
